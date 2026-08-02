@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Muhammad Aamir Khan — Walima Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Tangerine:wght@400;700&family=Cormorant+SC:wght@500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --rose: #C97D86;
+      --rose-deep: #A85560;
+      --rose-soft: #F3D9D9;
+      --gold: #B08542;
+      --gold-bright: #C89A5C;
+      --ivory: #FFFBF6;
+      --blush: #55404A;
+      --ink: #3A2C30;
+      --bg-1: #FBEFEA;
+      --bg-2: #F3E3E6;
+      --bg-3: #EADDEB;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg-2);
+      font-family: 'Cormorant Garamond', serif;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+
+    .stage {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      max-width: 520px;
+      margin: 0 auto;
+      background:
+        radial-gradient(120% 90% at 50% -10%, var(--bg-1) 0%, var(--bg-2) 45%, var(--bg-3) 100%);
+      overflow: hidden;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    /* ---------- shared ornament ---------- */
+    .stars {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: .45;
+      z-index: 2;
+    }
+
+    .stars span {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: var(--gold-bright);
+      border-radius: 50%;
+      animation: twinkle 3.5s ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+
+      0%,
+      100% {
+        opacity: .15;
+      }
+
+      50% {
+        opacity: .8;
+      }
+    }
+
+    /* ---------- rotating mandala watermark ---------- */
+    .mandala {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 380px;
+      height: 380px;
+      transform: translate(-50%, -50%);
+      z-index: 0;
+      pointer-events: none;
+      opacity: .16;
+      animation: spin 70s linear infinite;
+    }
+
+    .mandala.inner {
+      width: 240px;
+      height: 240px;
+      opacity: .2;
+      animation: spinRev 46s linear infinite;
+    }
+
+    .mandala svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    @keyframes spin {
+      from {
+        transform: translate(-50%, -50%) rotate(0deg);
+      }
+
+      to {
+        transform: translate(-50%, -50%) rotate(360deg);
+      }
+    }
+
+    @keyframes spinRev {
+      from {
+        transform: translate(-50%, -50%) rotate(360deg);
+      }
+
+      to {
+        transform: translate(-50%, -50%) rotate(0deg);
+      }
+    }
+
+    /* ---------- animated glow background ---------- */
+    .bg-glow {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .bg-glow span {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(22px);
+      background: radial-gradient(circle, rgba(224, 190, 140, .28), transparent 70%);
+      animation: drift 16s ease-in-out infinite;
+    }
+
+    .bg-glow span:nth-child(1) {
+      width: 420px;
+      height: 420px;
+      top: -15%;
+      left: -20%;
+      animation-duration: 18s;
+      background: radial-gradient(circle, rgba(217, 169, 174, .35), transparent 70%);
+    }
+
+    .bg-glow span:nth-child(2) {
+      width: 380px;
+      height: 380px;
+      bottom: -5%;
+      right: -18%;
+      animation-duration: 21s;
+      animation-delay: -4s;
+      background: radial-gradient(circle, rgba(234, 221, 235, .5), transparent 70%);
+    }
+
+    .bg-glow span:nth-child(3) {
+      width: 320px;
+      height: 320px;
+      top: 35%;
+      left: 45%;
+      animation-duration: 14s;
+      animation-delay: -7s;
+      background: radial-gradient(circle, rgba(224, 190, 140, .22), transparent 70%);
+    }
+
+    @keyframes drift {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1);
+        opacity: .55;
+      }
+
+      50% {
+        transform: translate(-18px, 22px) scale(1.15);
+        opacity: .85;
+      }
+    }
+
+    /* ---------- shimmer sweep ---------- */
+    .shimmer {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      overflow: hidden;
+      mix-blend-mode: soft-light;
+    }
+
+    .shimmer::before {
+      content: '';
+      position: absolute;
+      top: -60%;
+      left: -70%;
+      width: 55%;
+      height: 220%;
+      background: linear-gradient(75deg, transparent, rgba(224, 190, 140, .35), transparent);
+      transform: rotate(10deg);
+      animation: sweep 8s ease-in-out infinite;
+    }
+
+    @keyframes sweep {
+      0% {
+        left: -70%;
+      }
+
+      45% {
+        left: 130%;
+      }
+
+      100% {
+        left: 130%;
+      }
+    }
+
+    /* ---------- floating petals ---------- */
+    .petals {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .petals span {
+      position: absolute;
+      top: -6%;
+      width: 7px;
+      height: 7px;
+      background: var(--rose);
+      opacity: 0;
+      border-radius: 50% 0 50% 50%;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10%) rotate(0deg);
+        opacity: 0;
+      }
+
+      8% {
+        opacity: .7;
+      }
+
+      92% {
+        opacity: .55;
+      }
+
+      100% {
+        transform: translateY(112vh) rotate(300deg);
+        opacity: 0;
+      }
+    }
+
+    /* ---------- scattered low-opacity petals (static texture) ---------- */
+    .petal-scatter {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .petal-scatter svg {
+      position: absolute;
+      fill: var(--rose);
+      opacity: .16;
+      animation: petalPulse 8s ease-in-out infinite;
+    }
+
+    @keyframes petalPulse {
+
+      0%,
+      100% {
+        opacity: .1;
+        transform: scale(1) rotate(var(--rot, 0deg));
+      }
+
+      50% {
+        opacity: .24;
+        transform: scale(1.08) rotate(var(--rot, 0deg));
+      }
+    }
+
+    /* ---------- decorative frame + corners ---------- */
+    .frame {
+      position: absolute;
+      inset: 10px;
+      border: 1.5px solid rgba(201, 165, 107, .5);
+      border-radius: 20px;
+      pointer-events: none;
+      z-index: 15;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, .04) inset;
+      animation: frameGlow 6s ease-in-out infinite;
+    }
+
+    .frame::before {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(201, 165, 107, .3);
+      border-radius: 15px;
+    }
+
+    @keyframes frameGlow {
+
+      0%,
+      100% {
+        border-color: rgba(201, 165, 107, .4);
+      }
+
+      50% {
+        border-color: rgba(224, 190, 140, .75);
+      }
+    }
+
+    .corner {
+      position: absolute;
+      width: 42px;
+      height: 42px;
+      z-index: 16;
+      pointer-events: none;
+      opacity: .9;
+    }
+
+    .corner svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .corner.tl {
+      top: 12px;
+      left: 12px;
+    }
+
+    .corner.tr {
+      top: 12px;
+      right: 12px;
+      transform: scaleX(-1);
+    }
+
+    .corner.bl {
+      bottom: 12px;
+      left: 12px;
+      transform: scaleY(-1);
+    }
+
+    .corner.br {
+      bottom: 12px;
+      right: 12px;
+      transform: scale(-1, -1);
+    }
+
+    /* ---------- ENVELOPE SCREEN ---------- */
+    #envelopeScreen {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 20;
+      transition: opacity .8s ease, visibility .8s;
+    }
+
+    #envelopeScreen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .bismillah {
+      position: absolute;
+      top: 4%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--rose-deep);
+      font-size: 22px;
+      letter-spacing: .02em;
+      font-family: 'Cormorant Garamond', serif;
+      opacity: .92;
+      text-align: center;
+      width: 90%;
+      direction: rtl;
+    }
+
+    .bismillah-card {
+      position: static;
+      transform: none;
+      margin-bottom: 6px;
+      font-size: 24px;
+      width: 100%;
+    }
+
+    .bismillah-translation {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--blush);
+      font-size: 13px;
+      letter-spacing: .1em;
+      opacity: .92;
+      margin: 0 0 16px;
+      width: 100%;
+    }
+
+    .eyebrow {
+      position: absolute;
+      top: 9%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--rose-deep);
+      letter-spacing: .35em;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-family: 'Cormorant SC', serif;
+      opacity: .85;
+    }
+
+    .envelope-wrap {
+      position: relative;
+      width: 250px;
+      height: 170px;
+      cursor: pointer;
+      filter: drop-shadow(0 18px 30px rgba(201, 165, 107, .35));
+    }
+
+    .env-body {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(155deg, #FDF3F0, #F3D9D9);
+      border: 1px solid rgba(201, 165, 107, .6);
+    }
+
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(160deg, var(--gold-bright), var(--gold));
+      clip-path: polygon(0 0, 100% 0, 50% 62%);
+      transform-origin: top center;
+      transition: transform .9s cubic-bezier(.6, 0, .2, 1);
+      z-index: 3;
+    }
+
+    .envelope-wrap.open .env-flap {
+      transform: rotateX(180deg);
+    }
+
+    .env-shadow-flap {
+      position: absolute;
+      inset: 0;
+      clip-path: polygon(0 0, 100% 0, 50% 62%);
+      background: rgba(201, 165, 107, .1);
+      z-index: 1;
+    }
+
+    .seal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--gold-bright), var(--gold) 60%, #a9825a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant SC', serif;
+      color: var(--ivory);
+      font-size: 16px;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(201, 165, 107, .35), inset 0 1px 2px rgba(255, 255, 255, .5);
+      z-index: 5;
+      animation: pulse 2.6s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      50% {
+        transform: translate(-50%, -50%) scale(1.06);
+      }
+    }
+
+    .envelope-wrap.open .seal {
+      animation: none;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+
+    .tap-hint {
+      position: absolute;
+      bottom: 14%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--blush);
+      font-size: 15px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-family: 'Cormorant SC', serif;
+      opacity: .75;
+    }
+
+    .tap-hint::after {
+      content: '';
+      display: block;
+      width: 1px;
+      height: 22px;
+      background: var(--gold);
+      margin: 8px auto 0;
+      opacity: .6;
+    }
+
+    /* ---------- CARD SCREEN ---------- */
+    #card {
+      position: absolute;
+      inset: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .9s ease .1s, transform .9s ease .1s;
+      scrollbar-width: none;
+      z-index: 10;
+      scroll-snap-type: y mandatory;
+    }
+
+    #card::-webkit-scrollbar {
+      display: none;
+    }
+
+    #card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .panel {
+      position: relative;
+      min-height: 100dvh;
+      padding: 56px 30px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-bottom: 1px solid rgba(201, 165, 107, .25);
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .arch {
+      width: 100%;
+      max-width: 280px;
+      height: 90px;
+      margin: 0 auto 10px;
+      border: 1.5px solid var(--gold);
+      border-bottom: none;
+      border-radius: 120px 120px 0 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+    }
+
+    .arch::before {
+      content: '';
+      position: absolute;
+      inset: 8px 8px auto 8px;
+      bottom: auto;
+      height: calc(100% - 16px);
+      border: 1px solid rgba(201, 165, 107, .5);
+      border-bottom: none;
+      border-radius: 110px 110px 0 0;
+    }
+
+    .arch-glyph {
+      font-family: 'Cormorant SC', serif;
+      color: var(--rose-deep);
+      font-size: 13px;
+      letter-spacing: .3em;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .names {
+      font-family: 'Tangerine', cursive;
+      font-size: clamp(40px, 11vw, 68px);
+      color: var(--rose-deep);
+      line-height: 1;
+      margin: 4px 0 4px;
+      padding: 0 8px;
+      overflow-wrap: break-word;
+      word-break: keep-all;
+    }
+
+    .parent-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--blush);
+      font-size: clamp(12px, 3.2vw, 15px);
+      letter-spacing: .08em;
+      opacity: .95;
+      margin: 0 0 10px;
+    }
+
+    .invite-line {
+      color: var(--blush);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 15px;
+      line-height: 1.6;
+      max-width: 300px;
+      opacity: .98;
+      margin-bottom: 6px;
+      overflow-wrap: break-word;
+    }
+
+    .host-name {
+      display: block;
+      font-family: 'Cormorant SC', serif;
+      font-style: normal;
+      font-weight: 600;
+      color: var(--rose-deep);
+      font-size: 20px;
+      letter-spacing: .04em;
+      opacity: 1;
+      margin-bottom: 6px;
+      text-shadow: 0 0 18px rgba(224, 190, 140, .3);
+    }
+
+    .subtitle {
+      color: var(--blush);
+      font-size: 14px;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      font-family: 'Cormorant SC', serif;
+      opacity: .95;
+      margin-top: 6px;
+    }
+
+    .divider {
+      width: 70px;
+      height: 1px;
+      background: var(--gold);
+      margin: 22px auto;
+      opacity: .7;
+      position: relative;
+    }
+
+    .divider::before {
+      content: '✦';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: var(--rose-deep);
+      font-size: 11px;
+      background: transparent;
+    }
+
+    .label {
+      color: var(--rose-deep);
+      font-family: 'Cormorant SC', serif;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-bottom: 10px;
+      opacity: .9;
+    }
+
+    /* ---------- PROMINENT DATE HERO ---------- */
+    .date-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 10px 0 8px;
+      padding: 24px 32px;
+      border: 1.5px solid rgba(201, 165, 107, .5);
+      border-radius: 16px;
+      background: rgba(217, 169, 174, .1);
+      position: relative;
+    }
+
+    .date-hero::before,
+    .date-hero::after {
+      content: '✦';
+      position: absolute;
+      color: var(--rose-deep);
+      font-size: 10px;
+      opacity: .6;
+    }
+
+    .date-hero::before {
+      top: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .date-hero::after {
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .date-day-name {
+      font-family: 'Cormorant SC', serif;
+      color: var(--gold);
+      font-size: 14px;
+      letter-spacing: .35em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .date-number {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--rose-deep);
+      font-size: 72px;
+      font-weight: 600;
+      line-height: 1;
+      text-shadow: 0 0 30px rgba(224, 190, 140, .3);
+    }
+
+    .date-month-year {
+      font-family: 'Cormorant SC', serif;
+      color: var(--ink);
+      font-size: 22px;
+      letter-spacing: .2em;
+      margin-top: 2px;
+    }
+
+    .date-time-big {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--blush);
+      font-size: 18px;
+      letter-spacing: .1em;
+      margin-top: 8px;
+      font-style: italic;
+      opacity: .9;
+    }
+
+    /* ---------- COUNTDOWN ---------- */
+    .countdown {
+      display: flex;
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .cd-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 52px;
+    }
+
+    .cd-num {
+      font-size: 26px;
+      color: var(--rose-deep);
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      border: 1px solid rgba(201, 165, 107, .45);
+      border-radius: 6px;
+      padding: 8px 4px;
+      width: 100%;
+    }
+
+    .cd-lbl {
+      font-size: 10px;
+      letter-spacing: .2em;
+      color: var(--blush);
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+
+    /* ---------- VENUE ---------- */
+    .venue-name {
+      font-size: 26px;
+      color: var(--ink);
+      margin: 2px 0 2px;
+      font-style: italic;
+    }
+
+    .venue-address {
+      color: var(--blush);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 14px;
+      line-height: 1.5;
+      max-width: 280px;
+      opacity: .95;
+      margin: 4px 0 14px;
+      overflow-wrap: break-word;
+    }
+
+    .pin {
+      width: 34px;
+      height: 34px;
+      margin: 16px auto 0;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--rose-deep);
+      font-size: 15px;
+    }
+
+    .map-link {
+      margin-top: 6px;
+      display: inline-block;
+      text-decoration: none;
+      color: var(--ivory);
+      background: linear-gradient(160deg, var(--rose), var(--rose-deep));
+      padding: 12px 26px;
+      border-radius: 2px;
+      font-family: 'Cormorant SC', serif;
+      letter-spacing: .2em;
+      font-size: 12px;
+      text-transform: uppercase;
+      box-shadow: 0 8px 18px rgba(201, 138, 146, .35);
+    }
+
+    /* ---------- DUA / BLESSINGS SECTION ---------- */
+    .blessings-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    .dua-card {
+      width: 100%;
+      max-width: 320px;
+      padding: 28px 24px;
+      border: 1px solid rgba(201, 165, 107, .35);
+      border-radius: 14px;
+      background: rgba(217, 169, 174, .08);
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .dua-card::before {
+      content: '❝';
+      position: absolute;
+      top: 10px;
+      left: 14px;
+      font-size: 28px;
+      color: var(--gold);
+      opacity: .4;
+      font-family: serif;
+      line-height: 1;
+    }
+
+    .dua-arabic {
+      direction: rtl;
+      font-size: 22px;
+      color: var(--rose-deep);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+
+    .dua-translation {
+      font-size: 15px;
+      color: var(--blush);
+      font-style: italic;
+      line-height: 1.6;
+      opacity: .98;
+    }
+
+    .dua-reference {
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      margin-top: 10px;
+      opacity: .6;
+      font-family: 'Cormorant SC', serif;
+    }
+
+    .kindly-note {
+      max-width: 300px;
+      padding: 18px 22px;
+      border: 1px dashed rgba(201, 165, 107, .4);
+      border-radius: 10px;
+      background: rgba(217, 169, 174, .06);
+    }
+
+    .kindly-note-title {
+      color: var(--rose-deep);
+      font-family: 'Cormorant SC', serif;
+      font-size: 13px;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      opacity: .9;
+    }
+
+    .kindly-note-text {
+      color: var(--blush);
+      font-size: 15px;
+      line-height: 1.6;
+      opacity: .92;
+    }
+
+    /* ---------- CLOSING ---------- */
+    .closing {
+      font-family: 'Tangerine', cursive;
+      font-size: 46px;
+      color: var(--rose-deep);
+      margin-top: 4px;
+    }
+
+    .closing-sub {
+      color: var(--blush);
+      font-size: 14px;
+      letter-spacing: .15em;
+      margin-top: 8px;
+      text-transform: uppercase;
+      opacity: .9;
+    }
+
+    /* ---------- SECTION DIVIDER LINE ---------- */
+    .section-separator {
+      width: 120px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 28px auto;
+      position: relative;
+    }
+
+    .section-separator::before {
+      content: '◈';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: var(--gold);
+      font-size: 14px;
+      opacity: .6;
+    }
+
+    /* ---------- CONTACT SECTION ---------- */
+    .contact-section {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .contact-title {
+      font-family: 'Cormorant SC', serif;
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 4px;
+    }
+
+    .contact-numbers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-number {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--blush);
+      font-size: 18px;
+      letter-spacing: .05em;
+      text-decoration: none;
+      opacity: 0.95;
+      white-space: nowrap;
+    }
+
+    .contact-divider {
+      color: var(--gold);
+      opacity: 0.6;
+      font-size: 12px;
+    }
+
+    /* ---------- FLORAL ORNAMENT ---------- */
+    .floral-ornament {
+      width: 130px;
+      margin: 20px auto;
+      opacity: 0.9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .floral-ornament svg {
+      width: 100%;
+      height: auto;
+      fill: none;
+      stroke: var(--rose-deep);
+      stroke-width: 1.5;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .scale-in {
+      opacity: 0;
+      transform: scale(0.9);
+      transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .scale-in.visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+    }
+
+    .delay-100 {
+      transition-delay: 100ms;
+    }
+
+    .delay-200 {
+      transition-delay: 200ms;
+    }
+
+    .delay-300 {
+      transition-delay: 300ms;
+    }
+
+    .delay-400 {
+      transition-delay: 400ms;
+    }
+
+    /* ---------- MOBILE RESPONSIVE ---------- */
+    @media (max-width: 480px) {
+      .panel {
+        padding: 26px 22px 30px;
+      }
+
+      .bismillah {
+        font-size: 18px;
+      }
+
+      .bismillah-card {
+        font-size: 17px;
+        margin-bottom: 4px;
+      }
+
+      .bismillah-translation {
+        font-size: 10px;
+        margin: 0 0 10px;
+      }
+
+      .eyebrow {
+        font-size: 10px;
+        letter-spacing: .28em;
+      }
+
+      .arch {
+        max-width: 220px;
+        height: 66px;
+        margin-bottom: 6px;
+      }
+
+      .arch-glyph {
+        font-size: 9px;
+        letter-spacing: .18em;
+        margin-bottom: 5px;
+      }
+
+      .invite-line {
+        font-size: 12px;
+        max-width: 260px;
+        margin-bottom: 4px;
+      }
+
+      .host-name {
+        font-size: 16px;
+        margin-bottom: 4px;
+      }
+
+      .names {
+        font-size: clamp(32px, 10vw, 52px);
+        margin: 2px 0 4px;
+      }
+
+      .parent-name {
+        font-size: 11px;
+        margin: 0 0 6px;
+      }
+
+      .subtitle {
+        font-size: 11px;
+        letter-spacing: .16em;
+        margin-top: 4px;
+      }
+
+      .label {
+        margin-bottom: 6px;
+        font-size: 11px;
+        letter-spacing: .22em;
+      }
+
+      .divider {
+        margin: 12px auto;
+      }
+
+      .date-hero {
+        padding: 18px 20px;
+        margin: 8px 0 6px;
+      }
+
+      .date-number {
+        font-size: 54px;
+      }
+
+      .date-month-year {
+        font-size: 18px;
+        letter-spacing: .14em;
+      }
+
+      .date-time-big {
+        font-size: 15px;
+      }
+
+      .venue-name {
+        font-size: 21px;
+      }
+
+      .venue-address {
+        font-size: 12px;
+        max-width: 240px;
+      }
+
+      .map-link {
+        padding: 10px 20px;
+        font-size: 11px;
+      }
+
+      .countdown {
+        gap: 10px;
+      }
+
+      .cd-box {
+        min-width: 44px;
+      }
+
+      .cd-num {
+        font-size: 20px;
+        padding: 6px 3px;
+      }
+
+      .cd-lbl {
+        font-size: 9px;
+      }
+
+      .contact-section {
+        padding: 14px 16px !important;
+      }
+
+      .contact-numbers {
+        gap: 10px;
+      }
+
+      .contact-number {
+        font-size: 15px;
+      }
+
+      .dua-card {
+        padding: 20px 16px;
+        max-width: 100%;
+      }
+
+      .dua-arabic {
+        font-size: 19px;
+      }
+
+      .dua-translation {
+        font-size: 13px;
+      }
+
+      .kindly-note {
+        max-width: 100%;
+        padding: 14px 16px;
+      }
+
+      .kindly-note-text {
+        font-size: 13px;
+      }
+
+      .closing {
+        font-size: 36px;
+      }
+
+      .closing-sub {
+        font-size: 12px;
+      }
+
+      .floral-ornament {
+        width: 100px;
+        margin: 14px auto;
+      }
+
+      .envelope-wrap {
+        width: 210px;
+        height: 142px;
+      }
+
+      .seal {
+        width: 48px;
+        height: 48px;
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .names {
+        font-size: clamp(26px, 9vw, 38px);
+      }
+
+      .date-number {
+        font-size: 46px;
+      }
+
+      .contact-numbers {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .contact-divider {
+        display: none;
+      }
+    }
+
+    @media (max-height: 700px) {
+      .panel {
+        min-height: auto;
+        padding: 36px 20px 36px;
+      }
+    }
+
+    /* ---------- TALL MOBILE SCREENS ---------- */
+    @media (max-width: 480px) and (min-height: 780px) {
+      .panel {
+        padding: 60px 22px 60px;
+      }
+
+      .bismillah-card {
+        font-size: 21px;
+      }
+
+      .bismillah-translation {
+        font-size: 13px;
+      }
+
+      .arch {
+        max-width: 240px;
+        height: 78px;
+      }
+
+      .arch-glyph {
+        font-size: 11px;
+      }
+
+      .invite-line {
+        font-size: 15px;
+        max-width: 300px;
+      }
+
+      .host-name {
+        font-size: 19px;
+      }
+
+      .names {
+        font-size: clamp(38px, 10vw, 56px);
+      }
+
+      .parent-name {
+        font-size: 14px;
+      }
+
+      .subtitle {
+        font-size: 14px;
+      }
+
+      .label {
+        font-size: 13px;
+      }
+
+      .date-hero {
+        padding: 26px 30px;
+      }
+
+      .date-number {
+        font-size: 66px;
+      }
+
+      .date-month-year {
+        font-size: 21px;
+      }
+
+      .date-time-big {
+        font-size: 17px;
+      }
+
+      .venue-name {
+        font-size: 25px;
+      }
+
+      .venue-address {
+        font-size: 14px;
+        max-width: 300px;
+      }
+
+      .contact-number {
+        font-size: 18px;
+      }
+
+      .cd-num {
+        font-size: 25px;
+      }
+
+      .cd-lbl {
+        font-size: 11px;
+      }
+
+      .dua-arabic {
+        font-size: 21px;
+      }
+
+      .dua-translation {
+        font-size: 15px;
+      }
+
+      .kindly-note-text {
+        font-size: 15px;
+      }
+
+      .closing {
+        font-size: 42px;
+      }
+    }
+
+    /* ---------- ULTRA-SMALL PHONES ---------- */
+    @media (max-width: 340px) {
+      .envelope-wrap {
+        width: 190px;
+        height: 128px;
+      }
+
+      .seal {
+        width: 42px;
+        height: 42px;
+        font-size: 12px;
+      }
+
+      .eyebrow {
+        font-size: 9px;
+        letter-spacing: .22em;
+      }
+
+      .arch {
+        max-width: 180px;
+        height: 56px;
+      }
+
+      .date-hero {
+        padding: 14px 14px;
+      }
+
+      .date-number {
+        font-size: 40px;
+      }
+
+      .cd-box {
+        min-width: 38px;
+      }
+
+      .cd-num {
+        font-size: 17px;
+        padding: 5px 2px;
+      }
+
+      .venue-name {
+        font-size: 18px;
+      }
+
+      .dua-arabic {
+        font-size: 17px;
+      }
+    }
+
+    /* ---------- LANDSCAPE PHONES ---------- */
+    @media (max-height: 480px) and (orientation: landscape) {
+      .panel {
+        min-height: auto;
+        padding: 20px 20px 24px;
+      }
+
+      .bismillah-card {
+        font-size: 15px;
+        margin-bottom: 6px;
+      }
+
+      .arch {
+        max-width: 180px;
+        height: 50px;
+        margin-bottom: 4px;
+      }
+
+      .arch-glyph {
+        font-size: 8px;
+        margin-bottom: 3px;
+      }
+
+      .names {
+        font-size: clamp(22px, 7vw, 34px);
+      }
+
+      .bismillah-translation {
+        font-size: 9px;
+        margin: -4px 0 6px;
+      }
+
+      .invite-line {
+        font-size: 10px;
+        margin-bottom: 3px;
+      }
+
+      .parent-name {
+        font-size: 10px;
+        margin-bottom: 4px;
+      }
+
+      .subtitle {
+        font-size: 10px;
+      }
+
+      .divider {
+        margin: 8px auto;
+      }
+
+      .date-hero {
+        padding: 10px 18px;
+        margin: 4px 0;
+      }
+
+      .date-number {
+        font-size: 36px;
+      }
+
+      .date-month-year {
+        font-size: 14px;
+      }
+
+      .countdown {
+        margin-top: 10px;
+      }
+
+      .envelope-wrap {
+        width: 180px;
+        height: 118px;
+      }
+
+      .dua-card {
+        padding: 14px 16px;
+        margin-bottom: 10px;
+      }
+
+      .closing {
+        font-size: 28px;
+      }
+
+      .floral-ornament {
+        width: 80px;
+        margin: 8px auto;
+      }
+    }
+
+    /* ---------- TABLETS ---------- */
+    @media (min-width: 481px) and (max-width: 900px) {
+      .stage {
+        max-width: 520px;
+        box-shadow: 0 0 60px rgba(201, 165, 107, .2);
+        border-radius: 8px;
+      }
+    }
+
+    /* ---------- DESKTOP / LARGE SCREENS ---------- */
+    @media (min-width: 901px) {
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-2);
+      }
+
+      .stage {
+        height: min(100dvh, 920px);
+        border-radius: 16px;
+        box-shadow: 0 30px 80px rgba(201, 138, 146, .3);
+        margin: 20px auto;
+      }
+    }
+
+    /* ---------- FOLDABLES / VERY NARROW ---------- */
+    @media (max-width: 280px) {
+      .names {
+        font-size: clamp(20px, 8vw, 26px);
+      }
+
+      .date-number {
+        font-size: 32px;
+      }
+
+      .contact-number {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="stage" id="stage">
+    <div class="mandala outer">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="var(--rose-deep)" stroke-width="1">
+        <g>
+          <g transform="rotate(0 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(45 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(90 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(135 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(180 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(225 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(270 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(315 100 100)">
+            <path d="M100,18 C118,30 122,48 100,58 C78,48 82,30 100,18 Z" fill="var(--rose-deep)" stroke="none" opacity=".75" />
+            <path d="M100,18 Q94,4 100,-6 Q106,4 100,18 Z" fill="var(--gold)" stroke="none" opacity=".7" />
+            <circle cx="100" cy="18" r="2.6" fill="var(--gold-bright)" stroke="none" />
+          </g>
+        </g>
+        <circle cx="100" cy="100" r="66" stroke-dasharray="1 7" opacity=".7" />
+        <circle cx="100" cy="100" r="92" opacity=".5" />
+      </svg>
+    </div>
+    <div class="mandala inner">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="var(--gold)" stroke-width="1.2">
+        <g>
+          <g transform="rotate(0 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(60 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(120 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(180 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(240 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+          <g transform="rotate(300 100 100)">
+            <path d="M100,100 C100,70 118,58 130,58 C122,72 112,86 100,100 Z" fill="var(--rose)" stroke="none" opacity=".5" />
+            <circle cx="127" cy="60" r="2.2" fill="var(--gold-bright)" stroke="none" />
+          </g>
+        </g>
+        <circle cx="100" cy="100" r="9" fill="var(--gold-bright)" stroke="none" opacity=".55" />
+        <circle cx="100" cy="100" r="42" stroke-dasharray="1 6" opacity=".65" />
+      </svg>
+    </div>
+    <div class="bg-glow">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="petal-scatter">
+      <svg style="top:8%; left:6%; width:34px; height:34px; --rot:-15deg; animation-delay:0s;" viewBox="0 0 32 32"><path d="M16,2 C24,8 24,20 16,30 C8,20 8,8 16,2 Z"/></svg>
+      <svg style="top:18%; right:10%; width:26px; height:26px; --rot:20deg; animation-delay:1.5s;" viewBox="0 0 32 32"><path d="M16,2 C24,8 24,20 16,30 C8,20 8,8 16,2 Z"/></svg>
+      <svg style="bottom:22%; left:12%; width:30px; height:30px; --rot:8deg; animation-delay:3s;" viewBox="0 0 32 32"><path d="M16,2 C24,8 24,20 16,30 C8,20 8,8 16,2 Z"/></svg>
+      <svg style="bottom:12%; right:8%; width:38px; height:38px; --rot:-25deg; animation-delay:2s;" viewBox="0 0 32 32"><path d="M16,2 C24,8 24,20 16,30 C8,20 8,8 16,2 Z"/></svg>
+      <svg style="top:55%; left:4%; width:22px; height:22px; --rot:35deg; animation-delay:4.5s;" viewBox="0 0 32 32"><path d="M16,2 C24,8 24,20 16,30 C8,20 8,8 16,2 Z"/></svg>
+    </div>
+    <div class="petals" id="petals"></div>
+    <div class="stars" id="stars"></div>
+    <div class="shimmer"></div>
+
+    <div class="frame"></div>
+    <div class="corner tl">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4,40 Q4,4 40,4" fill="none" stroke="var(--gold)" stroke-width="1.2" />
+        <circle cx="4" cy="40" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="40" cy="4" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="4" cy="4" r="3.5" fill="none" stroke="var(--rose-deep)" stroke-width="1" />
+      </svg>
+    </div>
+    <div class="corner tr">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4,40 Q4,4 40,4" fill="none" stroke="var(--gold)" stroke-width="1.2" />
+        <circle cx="4" cy="40" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="40" cy="4" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="4" cy="4" r="3.5" fill="none" stroke="var(--rose-deep)" stroke-width="1" />
+      </svg>
+    </div>
+    <div class="corner bl">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4,40 Q4,4 40,4" fill="none" stroke="var(--gold)" stroke-width="1.2" />
+        <circle cx="4" cy="40" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="40" cy="4" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="4" cy="4" r="3.5" fill="none" stroke="var(--rose-deep)" stroke-width="1" />
+      </svg>
+    </div>
+    <div class="corner br">
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4,40 Q4,4 40,4" fill="none" stroke="var(--gold)" stroke-width="1.2" />
+        <circle cx="4" cy="40" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="40" cy="4" r="2.5" fill="var(--rose-deep)" />
+        <circle cx="4" cy="4" r="3.5" fill="none" stroke="var(--rose-deep)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <!-- ENVELOPE -->
+    <div id="envelopeScreen">
+      <div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+      <div class="eyebrow">You are invited</div>
+      <div class="envelope-wrap" id="envelope" onclick="openEnvelope(event)">
+        <div class="env-shadow-flap"></div>
+        <div class="env-body"></div>
+        <div class="seal">M A</div>
+        <div class="env-flap"></div>
+      </div>
+      <div class="tap-hint" id="tapHint">Tap to open</div>
+    </div>
+
+    <!-- CARD -->
+    <div id="card">
+      <!-- Panel 1: Name -->
+      <section class="panel">
+        <div class="bismillah bismillah-card fade-in">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+        <div class="bismillah-translation fade-in delay-100">In the name of Allah, the Most Merciful</div>
+        <div class="arch scale-in delay-100">
+          <div class="arch-glyph">Walima Ceremony</div>
+        </div>
+        <div class="invite-line fade-up delay-200"><span class="host-name">Mr &amp; Mrs Abdul Muqtadar Khan</span> cordially invite you to the Walima ceremony of their beloved son</div>
+        <div class="names fade-up delay-300">Muhammad Aamir Khan</div>
+        <div class="subtitle fade-up delay-400">joyfully invite you to celebrate with them</div>
+        <div class="divider fade-in delay-400"></div>
+        <div class="subtitle fade-in delay-400" style="opacity:.6;font-size:12px;">scroll for details ↓</div>
+      </section>
+
+      <!-- Panel 2: Date + Venue + RSVP -->
+      <section class="panel">
+        <div class="label fade-up">Save the Date</div>
+        <div class="date-hero scale-in delay-100">
+          <div class="date-day-name">Wednesday</div>
+          <div class="date-number">19</div>
+          <div class="date-month-year">August 2026</div>
+          <div class="date-time-big">9:00 PM onwards</div>
+        </div>
+
+        <div class="section-separator fade-in delay-200"></div>
+
+        <div class="label fade-up delay-200">Venue</div>
+        <div class="pin scale-in delay-300">✦</div>
+        <div class="venue-name fade-up delay-300">The Venue</div>
+        <div class="venue-address fade-up delay-300">V4X9+F29, Opposite Millennium, Rashid Minhas Road, Askari IV, Askari 4, Karachi</div>
+        <a class="map-link fade-up delay-400" href="https://www.google.com/maps/search/?api=1&query=V4X9%2BF29+Rashid+Minhas+Road+Askari+4+Karachi"
+          target="_blank" rel="noopener">View on Map</a>
+
+        <div class="section-separator fade-in delay-400"></div>
+
+        <div class="contact-section fade-up delay-400"
+          style="margin-bottom: 12px; padding: 18px 26px; border: 1.5px solid rgba(201,165,107,0.4); border-radius: 12px; background: rgba(217,169,174,0.08); width: 100%; max-width: 320px;">
+          <div class="contact-title"
+            style="font-size: 13px; font-weight: bold; letter-spacing: 0.25em; color: var(--rose-deep);">RSVP</div>
+          <div class="contact-numbers" style="margin-top: 8px;">
+            <a href="tel:03333201743" class="contact-number">0333 3201743</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 3: Countdown -->
+      <section class="panel">
+        <div class="label fade-up">Counting down to the big day</div>
+        <div class="countdown fade-up delay-100" id="countdown">
+          <div class="cd-box">
+            <div class="cd-num" id="cd-d">00</div>
+            <div class="cd-lbl">Days</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num" id="cd-h">00</div>
+            <div class="cd-lbl">Hrs</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num" id="cd-m">00</div>
+            <div class="cd-lbl">Min</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num" id="cd-s">00</div>
+            <div class="cd-lbl">Sec</div>
+          </div>
+        </div>
+        <div class="section-separator fade-in delay-200"></div>
+        <div class="venue-name fade-up delay-300" style="font-size:20px;">We can't wait to celebrate with you</div>
+      </section>
+
+      <!-- Panel 4: Dua & Blessings -->
+      <section class="panel">
+        <div class="label fade-up">Blessings & Prayers</div>
+        <div class="blessings-wrap">
+          <div class="dua-card fade-up delay-100">
+            <div class="dua-arabic">
+              بَارَكَ اللّٰهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِيْ خَيْرٍ
+            </div>
+            <div class="dua-translation">
+              "May Allah bless you, shower His blessings upon you, and unite you both in goodness."
+            </div>
+            <div class="dua-reference">— Sunan Abu Dawud</div>
+          </div>
+
+          <div class="dua-card fade-up delay-200">
+            <div class="dua-arabic">
+              رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ
+            </div>
+            <div class="dua-translation">
+              "Our Lord, grant us from our spouses and offspring comfort to our eyes."
+            </div>
+            <div class="dua-reference">— Surah Al-Furqan 25:74</div>
+          </div>
+
+          <div class="kindly-note fade-up delay-300">
+            <div class="kindly-note-title">A Humble Request</div>
+            <div class="kindly-note-text">
+              Nothing would make this day more special than having you with us. We warmly welcome your good wishes and prayers.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel 5: Closing -->
+      <section class="panel" style="border-bottom:none; justify-content: center; padding-bottom: 80px;">
+        <div class="floral-ornament fade-in delay-100">
+          <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50,15 Q35,0 10,15 Q35,30 50,15 Q65,0 90,15 Q65,30 50,15 Z" fill="var(--gold)" stroke="none" />
+            <circle cx="10" cy="15" r="2.5" fill="var(--rose-deep)" stroke="none" />
+            <circle cx="90" cy="15" r="2.5" fill="var(--rose-deep)" stroke="none" />
+            <circle cx="50" cy="15" r="4" fill="var(--rose-deep)" stroke="none" />
+          </svg>
+        </div>
+
+        <div class="closing fade-up delay-200">With warmth & joy</div>
+        <div class="closing-sub fade-up delay-300">Mr &amp; Mrs Abdul Muqtadar Khan</div>
+
+        <div class="floral-ornament fade-in delay-400" style="transform: rotate(180deg);">
+          <svg viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50,15 Q35,0 10,15 Q35,30 50,15 Q65,0 90,15 Q65,30 50,15 Z" fill="var(--gold)" stroke="none" />
+            <circle cx="10" cy="15" r="2.5" fill="var(--rose-deep)" stroke="none" />
+            <circle cx="90" cy="15" r="2.5" fill="var(--rose-deep)" stroke="none" />
+            <circle cx="50" cy="15" r="4" fill="var(--rose-deep)" stroke="none" />
+          </svg>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // stars
+    const starsEl = document.getElementById('stars');
+    for (let i = 0; i < 40; i++) {
+      const s = document.createElement('span');
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.animationDelay = (Math.random() * 3.5) + 's';
+      starsEl.appendChild(s);
+    }
+
+    // floating petals
+    const petalsEl = document.getElementById('petals');
+    for (let i = 0; i < 22; i++) {
+      const p = document.createElement('span');
+      p.style.left = Math.random() * 100 + '%';
+      const duration = 9 + Math.random() * 8;
+      p.style.animationDuration = duration + 's';
+      p.style.animationDelay = (Math.random() * duration) + 's';
+      const size = 4 + Math.random() * 4;
+      p.style.width = size + 'px';
+      p.style.height = size + 'px';
+      petalsEl.appendChild(p);
+    }
+
+    // scroll animations observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    // envelope open
+    let opened = false;
+    function openEnvelope(event) {
+      event.preventDefault();
+      event.stopPropagation();
+      if (opened) return;
+      opened = true;
+      const envelope = document.getElementById('envelope');
+      const envelopeScreen = document.getElementById('envelopeScreen');
+      const card = document.getElementById('card');
+      const tapHint = document.getElementById('tapHint');
+
+      envelope.classList.add('open');
+      tapHint.style.opacity = '0';
+
+      setTimeout(() => {
+        envelopeScreen.classList.add('hidden');
+        card.classList.add('show');
+        card.scrollTop = 0;
+
+        document.querySelectorAll('.fade-up, .scale-in, .fade-in').forEach(el => {
+          observer.observe(el);
+        });
+
+        startPageNavigation();
+      }, 650);
+    }
+
+    // ---------- PAGE NAVIGATION (tap to advance) ----------
+    let currentPanelIndex = 0;
+
+    function startPageNavigation() {
+      const cardEl = document.getElementById('card');
+      const panels = Array.from(cardEl.querySelectorAll('.panel'));
+
+      const panelObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.intersectionRatio > 0.5) {
+            currentPanelIndex = panels.indexOf(entry.target);
+          }
+        });
+      }, { threshold: [0.5] });
+      panels.forEach(p => panelObserver.observe(p));
+
+      function goTo(i) {
+        if (i < 0 || i >= panels.length) return;
+        panels[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
+        currentPanelIndex = i;
+      }
+
+      cardEl.addEventListener('click', (e) => {
+        if (e.target.closest('a, button, .music-toggle, .map-link, .contact-number')) return;
+        const nextIndex = currentPanelIndex + 1 < panels.length ? currentPanelIndex + 1 : 0;
+        goTo(nextIndex);
+      });
+    }
+
+    // countdown to 19 Aug 2026, 9:00 PM
+    function getTarget() {
+      return new Date(2026, 7, 19, 21, 0, 0); // month index 7 = August
+    }
+    const target = getTarget();
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function tick() {
+      const now = new Date();
+      let diff = Math.max(0, target - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      document.getElementById('cd-d').textContent = pad(d);
+      document.getElementById('cd-h').textContent = pad(h);
+      document.getElementById('cd-m').textContent = pad(m);
+      document.getElementById('cd-s').textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+
+</html>
